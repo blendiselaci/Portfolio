@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Blendi Selaci premium AI Engineering portfolio website.">
+    <title>Blendi Selaci | AI Engineer Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Orbitron:wght@500;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <canvas id="particle-canvas" aria-hidden="true"></canvas>
+    <div class="cursor-glow" aria-hidden="true"></div>
+
+    <!-- Header / Navigation Section -->
+    <header class="site-header">
+        <nav class="nav-shell" aria-label="Primary navigation">
+            <a href="#hero" class="brand">B<span>Selaci</span></a>
+            <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <div class="nav-links">
+                <a href="#about">About</a>
+                <a href="#skills">Skills</a>
+                <a href="#experience">Experience</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact">Contact</a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero section">
+            <div class="hero-grid">
+                <div class="hero-content reveal">
+                    <p class="section-kicker">Neural systems meet clean software</p>
+                    <h1>Blendi Selaci</h1>
+                    <p class="hero-subtitle">AI Engineering Student | Software Developer</p>
+                    <p class="typing-line">I build as a <span id="typed-text"></span><span class="typing-cursor">|</span></p>
+                    <div class="hero-actions">
+                        <a href="#projects" class="btn btn-primary">View Projects</a>
+                        <a href="#contact" class="btn btn-secondary">Contact Me</a>
+                        <a href="Blendi_Selaci.pdf" class="btn btn-secondary" download>Download CV</a>
+                    </div>
+                </div>
+                <div class="ai-visual reveal" aria-hidden="true">
+                    <div class="robot-core">
+                        <div class="robot-head">
+                            <span class="eye"></span>
+                            <span class="eye"></span>
+                        </div>
+                        <div class="robot-body">
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                        </div>
+                    </div>
+                    <div class="orbit orbit-one"></div>
+                    <div class="orbit orbit-two"></div>
+                    <div class="scan-line"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Me Section -->
+        <section id="about" class="section about">
+            <div class="section-heading reveal">
+                <p class="section-kicker">Profile</p>
+                <h2>About Me</h2>
+            </div>
+            <article class="glass-card about-card reveal">
+                <i class="fa-solid fa-brain card-icon"></i>
+                <p>I'm an AI Engineering student passionate about building intelligent software, web applications, and automation systems. I enjoy solving real-world problems through programming and continuously learning modern technologies.</p>
+            </article>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="section skills">
+            <div class="section-heading reveal">
+                <p class="section-kicker">Capabilities</p>
+                <h2>Skills</h2>
+            </div>
+            <div class="skills-grid">
+                <article class="skill-card reveal" data-progress="90">
+                    <i class="fa-brands fa-python"></i>
+                    <h3>Python</h3>
+                    <div class="progress-info"><span>Proficiency</span><strong>0%</strong></div>
+                    <div class="progress-track"><span></span></div>
+                </article>
+                <article class="skill-card reveal" data-progress="85">
+                    <i class="fa-brands fa-php"></i>
+                    <h3>PHP</h3>
+                    <div class="progress-info"><span>Proficiency</span><strong>0%</strong></div>
+                    <div class="progress-track"><span></span></div>
+                </article>
+                <article class="skill-card reveal" data-progress="50">
+                    <i class="fa-brands fa-java"></i>
+                    <h3>Java</h3>
+                    <div class="progress-info"><span>Proficiency</span><strong>0%</strong></div>
+                    <div class="progress-track"><span></span></div>
+                </article>
+                <article class="skill-card reveal" data-progress="75">
+                    <i class="fa-brands fa-js"></i>
+                    <h3>JavaScript</h3>
+                    <div class="progress-info"><span>Proficiency</span><strong>0%</strong></div>
+                    <div class="progress-track"><span></span></div>
+                </article>
+                <article class="skill-card reveal" data-progress="99">
+                    <i class="fa-brands fa-html5"></i>
+                    <h3>HTML</h3>
+                    <div class="progress-info"><span>Proficiency</span><strong>0%</strong></div>
+                    <div class="progress-track"><span></span></div>
+                </article>
+                <article class="skill-card reveal" data-progress="99">
+                    <i class="fa-brands fa-css3-alt"></i>
+                    <h3>CSS</h3>
+                    <div class="progress-info"><span>Proficiency</span><strong>0%</strong></div>
+                    <div class="progress-track"><span></span></div>
+                </article>
+                <article class="skill-card reveal" data-progress="85">
+                    <i class="fa-brands fa-sass"></i>
+                    <h3>SCSS</h3>
+                    <div class="progress-info"><span>Proficiency</span><strong>0%</strong></div>
+                    <div class="progress-track"><span></span></div>
+                </article>
+                <article class="skill-card reveal" data-progress="90">
+                    <i class="fa-brands fa-bootstrap"></i>
+                    <h3>Bootstrap</h3>
+                    <div class="progress-info"><span>Proficiency</span><strong>0%</strong></div>
+                    <div class="progress-track"><span></span></div>
+                </article>
+            </div>
+        </section>
+
+        <!-- Technologies Section -->
+        <section id="technologies" class="section technologies">
+            <div class="section-heading reveal">
+                <p class="section-kicker">Toolchain</p>
+                <h2>Technologies</h2>
+            </div>
+            <div class="tech-grid">
+                <article class="tech-card reveal"><i class="fa-brands fa-git-alt"></i><span>Git</span></article>
+                <article class="tech-card reveal"><i class="fa-brands fa-github"></i><span>GitHub</span></article>
+                <article class="tech-card reveal"><i class="fa-solid fa-code"></i><span>VS Code</span></article>
+                <article class="tech-card reveal"><i class="fa-solid fa-database"></i><span>MySQL</span></article>
+                <article class="tech-card reveal"><i class="fa-solid fa-server"></i><span>XAMPP</span></article>
+            </div>
+        </section>
+
+        <!-- Experience Section -->
+        <section id="experience" class="section experience">
+            <div class="section-heading reveal">
+                <p class="section-kicker">Timeline</p>
+                <h2>Experience</h2>
+            </div>
+            <div class="experience-grid">
+                <article class="glass-card experience-card reveal">
+                    <span class="year">2023</span>
+                    <h3>Web Designer Intern</h3>
+                    <h4>Sepr L'École Des Métiers France</h4>
+                    <p>Worked on educational websites and collaborated on web design projects for the school.</p>
+                </article>
+                <article class="glass-card experience-card reveal">
+                    <span class="year">Internship</span>
+                    <h3>Frontend Intern</h3>
+                    <h4>ATD Academy Kosovo</h4>
+                    <p>Developed and improved landing pages using modern frontend technologies.</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="section projects">
+            <div class="section-heading reveal">
+                <p class="section-kicker">Builds</p>
+                <h2>Projects</h2>
+            </div>
+            <div class="projects-grid">
+                <article class="project-card reveal">
+                    <div class="project-placeholder"><i class="fa-solid fa-microchip"></i></div>
+                    <h3>Project Title</h3>
+                    <p>Project description placeholder. Replace this with your project summary later.</p>
+                    <div class="project-actions">
+                        <a href="https://github.com/blendiselaci" class="mini-btn" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> GitHub</a>
+                        <a href="#" class="mini-btn"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo</a>
+                    </div>
+                </article>
+                <article class="project-card reveal">
+                    <div class="project-placeholder"><i class="fa-solid fa-network-wired"></i></div>
+                    <h3>Project Title</h3>
+                    <p>Project description placeholder. Replace this with your project summary later.</p>
+                    <div class="project-actions">
+                        <a href="https://github.com/blendiselaci" class="mini-btn" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> GitHub</a>
+                        <a href="#" class="mini-btn"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo</a>
+                    </div>
+                </article>
+                <article class="project-card reveal">
+                    <div class="project-placeholder"><i class="fa-solid fa-terminal"></i></div>
+                    <h3>Project Title</h3>
+                    <p>Project description placeholder. Replace this with your project summary later.</p>
+                    <div class="project-actions">
+                        <a href="https://github.com/blendiselaci" class="mini-btn" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> GitHub</a>
+                        <a href="#" class="mini-btn"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo</a>
+                    </div>
+                </article>
+                <article class="project-card reveal">
+                    <div class="project-placeholder"><i class="fa-solid fa-shield-halved"></i></div>
+                    <h3>Project Title</h3>
+                    <p>Project description placeholder. Replace this with your project summary later.</p>
+                    <div class="project-actions">
+                        <a href="https://github.com/blendiselaci" class="mini-btn" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> GitHub</a>
+                        <a href="#" class="mini-btn"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo</a>
+                    </div>
+                </article>
+                <article class="project-card reveal">
+                    <div class="project-placeholder"><i class="fa-solid fa-robot"></i></div>
+                    <h3>Project Title</h3>
+                    <p>Project description placeholder. Replace this with your project summary later.</p>
+                    <div class="project-actions">
+                        <a href="https://github.com/blendiselaci" class="mini-btn" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> GitHub</a>
+                        <a href="#" class="mini-btn"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo</a>
+                    </div>
+                </article>
+                <article class="project-card reveal">
+                    <div class="project-placeholder"><i class="fa-solid fa-cloud-bolt"></i></div>
+                    <h3>Project Title</h3>
+                    <p>Project description placeholder. Replace this with your project summary later.</p>
+                    <div class="project-actions">
+                        <a href="https://github.com/blendiselaci" class="mini-btn" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> GitHub</a>
+                        <a href="#" class="mini-btn"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo</a>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section contact">
+            <div class="section-heading reveal">
+                <p class="section-kicker">Connect</p>
+                <h2>Contact</h2>
+            </div>
+            <div class="contact-grid">
+                <div class="glass-card contact-info reveal">
+                    <a href="mailto:blendiselaci28@gmail.com"><i class="fa-solid fa-envelope"></i> blendiselaci28@gmail.com</a>
+                    <a href="https://wa.me/38345723477" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i> +383 45 723 477</a>
+                    <a href="https://github.com/blendiselaci" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> GitHub</a>
+                    <a href="https://www.linkedin.com/in/blendi-selaci-6095b0364/" target="_blank" rel="noopener"><i class="fa-brands fa-linkedin"></i> LinkedIn</a>
+                    <a href="#"><i class="fa-solid fa-location-dot"></i> Kosovo</a>
+                </div>
+                <form class="glass-card contact-form reveal">
+                    <label for="name">Name</label>
+                    <input id="name" name="name" type="text" placeholder="Your name" required>
+                    <label for="email">Email</label>
+                    <input id="email" name="email" type="email" placeholder="your@email.com" required>
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="5" placeholder="Tell me about your idea" required></textarea>
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer Section -->
+    <footer class="site-footer">
+        <p>Designed for the future. Built with HTML, CSS, and JavaScript.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
